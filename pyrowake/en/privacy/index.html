@@ -31,15 +31,16 @@
 <main>
 <nav class="langs-top" aria-label="Languages"><a href="../">Pyrowake</a> · <a href="../../privacy/" hreflang="it" lang="it">Italiano</a> · <a href="./" hreflang="en" lang="en" aria-current="page">English</a></nav>
 <h1>Privacy Policy of Pyrowake</h1>
-<p class="meta">Last updated: December 9, 2026. Applies to Pyrowake (com.tiramistack.pyrowake) on Android and iOS.</p>
+<p class="meta">Last updated: December 11, 2026. Applies to Pyrowake (com.tiramistack.pyrowake) on Android and iOS.</p>
 
 <h2>In short</h2>
+<p>Pyrowake is an offline-first arcade game designed to collect as little data as possible:</p>
 <ul>
 <li>No developer account and no sign-up required.</li>
 <li>No ads, no in-app purchases, and no tracking or profiling SDKs.</li>
 <li>No servers operated by the developer: I do not receive or store your scores, game sessions, or personal data on my own servers.</li>
 <li>Game data stays on your device only: high scores, local stats, gems, chosen flame, goals, Daily Challenge records, and settings remain exclusively on your phone.</li>
-<li>Optional platform leaderboards: if you choose to use leaderboards through Google Play Games (on Android) or Apple Game Center (on iOS), the associated data is handled directly by Google or Apple under their own privacy policies.</li>
+<li>Platform leaderboards, which you can turn off: if your phone has a Google Play Games profile (on Android) or is signed in to Apple Game Center (on iOS), Pyrowake signs in and submits Survival scores to the leaderboards; you can turn submission off in Settings. The data is then handled by Google or Apple under their own privacy policies (see <a href="#leaderboards">Leaderboards</a>).</li>
 </ul>
 
 <h2>Who I am</h2>
@@ -48,31 +49,36 @@
 
 <h2>What data is processed and how</h2>
 
-<h3>Data stored only on your device</h3>
+<h3>Data stored only on your device (never sent to the developer)</h3>
 <p>For normal gameplay functionality, Pyrowake saves the following strictly in your device&#39;s local storage:</p>
 <ul>
 <li><strong>High scores and local stats:</strong> your personal best score, your best leaderboard-eligible score, total runs played, total gems collected, maximum number of simultaneous shadows reached, and initial onboarding run state.</li>
 <li><strong>Gems and chosen flame:</strong> your permanent gem balance (earned exclusively by playing, with no real money or in-app purchases), the list of unlocked cosmetic flames, and your currently equipped flame.</li>
 <li><strong>Goals:</strong> the list of unlocked local goals, the maximum number of ×2 gem steals achieved in a single run, and the number of Daily Challenges completed.</li>
+<li><strong>Levels and maps:</strong> the levels you have completed with the stars and best score earned, the last level selected, the worlds unlocked and the rewards already claimed, the Survival maps unlocked with the record for each, and the selected map.</li>
 <li><strong>Daily Challenge record:</strong> the UTC date and best score for the current Daily Challenge, your streak of consecutive days played, and the last UTC date played.</li>
-<li><strong>Settings:</strong> your chosen control mode (Trail, Fixed, or Free), sound effects (on or off), background music (on or off), haptic vibration (on or off), and arena color palette (Dusk, Moss, Copper, or Ash).</li>
+<li><strong>Settings:</strong> your chosen control mode (Trail, Fixed, or Free), sound effects (on or off), background music (on or off), haptic vibration (on or off), leaderboard score submission (on or off), and arena color palette (Dusk, Moss, Copper, or Ash).</li>
+<li><strong>Rating request:</strong> how many times the game has already shown you the store rating window (at most 3) and the date of the last request, so that it is not shown again for at least 120 days.</li>
 </ul>
 <p>This data stays only on your phone and never leaves your device toward me: I do not receive it, cannot see it, and cannot recover it. Local storage is strictly necessary to provide the service requested by the user (Article 5(3) of Directive 2002/58/EC — ePrivacy Directive; Article 122 of Italian Legislative Decree No. 196/2003).</p>
 <p><strong>How to delete it:</strong> you can delete all locally stored data at any time by clearing the app&#39;s data in your device settings (on Android) or by uninstalling Pyrowake (on Android and iOS).</p>
+<p><strong>System backup:</strong> if you have Android (Google) backup or iCloud (Apple) backup turned on, the operating system may include this local data in your account&#39;s backup, which is managed by Google or Apple under their policies. I do not receive or have access to those backups; to delete them, use the backup settings of your account.</p>
 
-<h3>Leaderboards via Google Play Games and Apple Game Center (optional)</h3>
+<h3 id="leaderboards">Leaderboards via Google Play Games and Apple Game Center</h3>
 <p>Pyrowake integrates native platform leaderboards provided by:</p>
 <ul>
 <li><strong>Google Play Games Services</strong> on Android (provided by Google Ireland Limited in the European Economic Area and Switzerland, and by Google LLC elsewhere);</li>
 <li><strong>Apple Game Center (GameKit)</strong> on iOS (provided by Apple Distribution International Ltd. in the European Economic Area, and by Apple Inc. elsewhere).</li>
 </ul>
-<p>If you choose to sign in to Google Play Games or Apple Game Center and submit your scores:</p>
+<p>If your phone has a Google Play Games profile or is signed in to Game Center, Pyrowake signs in automatically at launch and, at the end of every valid Survival run, submits the score to the leaderboard of the map played (4 leaderboards: Classic, Cloister, Baths, Crucible). If a submission fails (for example with no network or no sign-in), at the next successful sign-in Pyrowake submits your best score for each map, which is stored only on your phone. Levels and the Daily Challenge submit nothing. Leaderboards are separate per platform: Android players appear only in the Google Play Games leaderboards, iPhone players only in the Game Center ones; there is no shared leaderboard and I do not combine data from the two platforms. For this submission I am the controller, on the basis of my legitimate interest in offering leaderboards (Art. 6(1)(f) GDPR). Google and Apple then process the data under their own privacy policies; the Google SDK also collects technical diagnostic data. You can object at any time by turning submission off in Settings, by disconnecting the game, or by signing out of Play Games / Game Center.</p>
+<p>In Pyrowake&#39;s <strong>Settings</strong> there is a <strong>&quot;SEND SCORES&quot;</strong> switch (sending scores to leaderboards): if you turn it off, the app no longer submits any score.</p>
+<p>When submission is on:</p>
 <ul>
-<li>your platform player identifier (pseudonymous personal data), the gamer profile you configured with Google or Apple, and the eligible scores you submit to leaderboards are processed;</li>
+<li>your platform player identifier (pseudonymous personal data), the gamer profile you configured with Google or Apple, and the eligible scores submitted to leaderboards are processed;</li>
 <li>this data is transmitted in encrypted form (HTTPS/TLS) directly between the app and Google or Apple servers, which handle it under their own privacy policies and your account visibility settings (for example, public or friends only);</li>
 <li>I do not operate my own backend, do not receive your real name or email address from these services, and do not combine leaderboard data with any other sources.</li>
 </ul>
-<p>Using leaderboards is optional: you can play Pyrowake completely offline without signing in to Google Play Games or Apple Game Center.</p>
+<p>Leaderboards are optional: you can play Pyrowake completely offline, without any Google Play Games or Game Center profile, and the app remains fully usable without signing in.</p>
 <p>For more information and to manage or delete your gaming profile data, please consult the providers&#39; official policies:</p>
 <ul>
 <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
@@ -83,20 +89,27 @@
 
 <h3>If you write to me by email (support or privacy inquiries)</h3>
 <p>Writing to me is optional. Emails sent to <a href="mailto:tiramistack@gmail.com">tiramistack@gmail.com</a> are the only personal data I receive directly: your email address and what you write in the message.</p>
-<p>I use your messages solely to reply to you and handle reports or requests, on the basis of my legitimate interest in responding (Art. 6(1)(f) GDPR) or, when you ask to exercise your data protection rights, to comply with my legal obligation to reply (Art. 6(1)(c) GDPR).</p>
-<p>I keep emails for 12 months from the last message, then delete them (unless retention is required by law). Email goes through Gmail, a Google service, under its terms. Google may store messages outside the European Union, for example in the United States.</p>
+<ul>
+<li><strong>Purpose and legal basis:</strong> I use your messages solely to reply to you and handle reports or requests, on the basis of my legitimate interest in responding (Art. 6(1)(f) GDPR) or, when you ask to exercise your data protection rights, to comply with my legal obligation to reply (Art. 6(1)(c) GDPR).</li>
+<li><strong>Retention:</strong> I keep emails for 12 months from the last message, then delete them (unless retention is required by law).</li>
+<li><strong>Mail service:</strong> email goes through Gmail, a Google service, under its terms. Google may store messages outside the European Union, for example in the United States (see <a href="#transfers">International data transfers</a>).</li>
+</ul>
+<p>In Settings, &quot;SUPPORT&quot; opens your email app with a message already addressed to <a href="mailto:tiramistack+pyrowake@gmail.com">tiramistack+pyrowake@gmail.com</a>, containing the app version and the operating system version to help me understand the problem. You can see and delete these details before sending; nothing is sent until you tap Send. This address goes to the same inbox as tiramistack@gmail.com, and everything in this section applies to it.</p>
 
 <h3>Platform diagnostics (app stores and operating system)</h3>
 <p>When you download Pyrowake, your phone&#39;s app store (Google Play on Android, App Store on iOS) processes your account data under its own privacy notice. Store reviews are public, and so are my replies.</p>
 <p>From Google Play and Apple I receive only overall statistics (such as installs and ratings) and crash reports that the operating system sends only if you enabled such sharing in your device or Google/Apple account settings. I use them solely to fix bugs, on the basis of my legitimate interest (Art. 6(1)(f) GDPR). They remain in Google Play Console or App Store Connect for the period set by Google or Apple, and I do not copy them anywhere else.</p>
+<p>From time to time, the game may show you the Google Play or App Store rating window; &quot;RATE&quot; in Settings opens the store page instead. Ratings are handled by Google or Apple: I do not know whether you left one, and I only see public reviews and overall statistics (during closed testing on Google Play, testers&#39; ratings reach me privately through the Play Console instead).</p>
 
 <h2>No sale of data and no advertising</h2>
 <p>I do not sell your data, do not share it for advertising purposes, and do not use personal data for cross-app tracking, profiling, or automated decision-making that produces legal effects concerning you or similarly significantly affects you (Art. 22 GDPR; Arts. 22A–22D UK GDPR; California Consumer Privacy Act — CCPA/CPRA).</p>
 
-<h2>International data transfers</h2>
+<h2 id="transfers">International data transfers</h2>
 <p>I do not operate my own game servers and do not transfer gameplay data to third countries.</p>
-<p>For contact emails (Gmail), messages you send me may be stored by Google outside the European Union, for example in the United States. For the United States, the European Commission&#39;s adequacy decision of July 10, 2023 (EU-U.S. Data Privacy Framework) applies, in which Google LLC participates (as well as the UK Extension for the United Kingdom and the Swiss-U.S. Data Privacy Framework for Switzerland).</p>
-<p>If you use the optional Google Play Games or Apple Game Center leaderboards, any transfer of data outside the European Economic Area, the United Kingdom, or Switzerland is managed directly by Google or Apple under their own privacy policies and safeguards (such as Standard Contractual Clauses or the Data Privacy Framework, where applicable).</p>
+<ul>
+<li><strong>Contact emails (Gmail):</strong> messages you send me may be stored by Google outside the European Union, for example in the United States. For the United States, the European Commission&#39;s adequacy decision of July 10, 2023 (EU-U.S. Data Privacy Framework) applies, in which Google LLC participates (as well as the UK Extension for the United Kingdom and the Swiss-U.S. Data Privacy Framework for Switzerland).</li>
+<li><strong>Leaderboards:</strong> if submission is on and you use Google Play Games or Apple Game Center, any transfer of data outside the European Economic Area, the United Kingdom, or Switzerland is managed directly by Google or Apple under their own privacy policies and safeguards (such as Standard Contractual Clauses or the Data Privacy Framework, where applicable).</li>
+</ul>
 
 <h2>Children&#39;s privacy</h2>
 <p>Pyrowake does not require a developer account, contains no chat or user-generated content, and does not knowingly collect personal data from children on developer servers.</p>
@@ -112,11 +125,12 @@
 <li><strong>United Kingdom (where applicable):</strong> the UK GDPR and Data Protection Act 2018 also apply; you may first submit a complaint to me (acknowledged within 30 days) and contact the competent authority (<a href="https://ico.org.uk/">ico.org.uk</a>)</li>
 <li><strong>Switzerland (where applicable):</strong> the Swiss Federal Act on Data Protection (FADP) also applies, with a reply within 30 days and the right to contact the <a href="https://www.edoeb.admin.ch/">Federal Data Protection and Information Commissioner (FDPIC)</a></li>
 </ul>
-<p>Where applicable, rights under Brazil&#39;s LGPD and U.S. state privacy laws also remain unaffected. For leaderboard data managed by Google Play Games or Apple Game Center, please exercise your rights directly through your Google or Apple account privacy tools.</p>
+<p>Where applicable, rights under Brazil&#39;s LGPD and U.S. state privacy laws also remain unaffected.</p>
+<p>For leaderboard data managed by Google Play Games or Apple Game Center, please exercise your rights directly through your Google or Apple account privacy tools.</p>
 
-<h2>This page and updates</h2>
-<p>If I update this notice (for example for new features or legal changes), I will publish the updated version at this same address with the new date at the top.</p>
-<p>This page uses no cookies, tracking scripts, or analytics. The hosting service, GitHub Pages, may log technical data such as your IP address for security reasons under its own privacy statement.</p>
+<h2>Web page and updates</h2>
+<p>The web page hosting this notice (https://tiramistack.github.io/pyrowake/en/privacy/ and https://tiramistack.github.io/pyrowake/privacy/) uses no cookies, tracking scripts, or analytics. The hosting service, GitHub Pages, may log technical data such as your IP address for security reasons under its own privacy statement.</p>
+<p>If I update this notice (for example for new features or legal changes), I will publish the updated version at the same address with the new date at the top.</p>
 
 <nav class="langs" aria-label="Languages">Languages: <a href="../../privacy/" hreflang="it" lang="it">Italiano</a> · <a href="./" hreflang="en" lang="en" aria-current="page">English</a></nav>
 </main>
